@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">RecyclerView App</string>
+    <string name="products">Товары</string>
+    <string name="courses">Курсы</string>
+    <string name="users">Пользователи</string>
+    <string name="product_list">Список товаров</string>
+    <string name="course_list">Список курсов</string>
+    <string name="user_list">Список пользователей</string>
+</resources>
